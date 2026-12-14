@@ -1,6 +1,7 @@
 name: Nuevo workflow
 on:
-  push:[main]
+  push:
+    branches:[main]
 
 jobs:
   prueba:
