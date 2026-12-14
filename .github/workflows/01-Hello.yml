@@ -1,5 +1,6 @@
 name: Nuevo workflow
-on: workflow_dispatch
+on:
+  push:[main]
 
 jobs:
   prueba:
