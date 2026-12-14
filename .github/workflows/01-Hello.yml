@@ -15,3 +15,12 @@ jobs:
         
       - name: ver archivos del proyecto
         run: ls -l
+        
+repo_file:
+    runs-on: ubuntu-24.04
+    steps: 
+      name: Traer codigo del proyecto
+      uses: actions/checkout@v6
+      
+      name: ver codigo proyecto
+      run: ls -l
